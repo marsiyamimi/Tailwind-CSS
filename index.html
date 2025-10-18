@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burger Bachelor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="font-sans bg-white scroll-smooth">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-gray-900 text-white shadow-lg z-50">
+      <div class="container mx-auto flex flex-wrap items-center justify-between py-3 px-4">
+        <a href="#" class="text-2xl font-bold">Burger Bachelor</a>
+        <button
+          id="menu-toggle"
+          class="text-white lg:hidden focus:outline-none"
+        >
+          ☰
+        </button>
+        <div
+          id="navbarContent"
+          class="hidden w-full lg:flex lg:w-auto lg:items-center"
+        >
+          <ul class="flex flex-col lg:flex-row lg:space-x-6 text-lg mt-4 lg:mt-0">
+            <li><a href="#home" class="text-yellow-400 hover:text-yellow-300">Home</a></li>
+            <li><a href="#menu" class="hover:text-yellow-300">Menu</a></li>
+            <li><a href="#about" class="hover:text-yellow-300">About</a></li>
+            <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+          </ul>
+          <button class="mt-4 lg:mt-0 lg:ml-6 border border-yellow-400 text-yellow-400 rounded-full px-4 py-2 hover:bg-yellow-400 hover:text-gray-900 transition">+8801725031158</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section
+      id="home"
+      class="h-screen flex justify-center items-center text-center bg-cover bg-center"
+      style="background-image: url('bg-1.jpg');"
+    >
+      <div class="text-white px-4">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-3">
+          BURGER BACHELOR <span class="text-yellow-400">MEXICAN</span>
+        </h1>
+        <p class="text-lg md:text-xl mb-6">Savor the taste of the best burgers in town!</p>
+        <a
+          href="#menu"
+          class="bg-yellow-400 text-gray-900 font-semibold py-3 px-6 rounded-lg text-lg hover:bg-yellow-300 transition"
+          >Explore Menu</a
+        >
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-16">
+      <div class="container mx-auto text-center px-4">
+        <h2 class="text-3xl font-bold mb-2">Our Menu</h2>
+        <p class="text-gray-500 mb-10">Discover our delicious offerings.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-lg shadow-lg hover:scale-105 transition transform">
+            <img src="burger-2.jpeg" alt="Burger 1" class="rounded-t-lg w-full h-64 object-cover" />
+            <div class="p-5">
+              <h5 class="text-xl font-semibold">Classic Burger</h5>
+              <p class="text-gray-600 mt-2">$8.99</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-lg hover:scale-105 transition transform">
+            <img src="burger-3.jpg" alt="Burger 2" class="rounded-t-lg w-full h-64 object-cover" />
+            <div class="p-5">
+              <h5 class="text-xl font-semibold">Cheese Burger</h5>
+              <p class="text-gray-600 mt-2">$9.99</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-lg hover:scale-105 transition transform">
+            <img src="burger-4.jpg" alt="Burger 3" class="rounded-t-lg w-full h-64 object-cover" />
+            <div class="p-5">
+              <h5 class="text-xl font-semibold">Veggie Burger</h5>
+              <p class="text-gray-600 mt-2">$7.99</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-100 py-16 text-center px-4">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold mb-2">About Us</h2>
+        <p class="text-gray-500 mb-6">Learn more about our journey and passion for burgers.</p>
+        <p class="text-gray-700 max-w-2xl mx-auto">
+          We started our journey in 2010 with a mission to serve the best burgers in the city.
+          Our secret lies in the freshest ingredients and unique recipes that keep our customers coming back for more.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 text-center px-4">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold mb-2">Contact Us</h2>
+        <p class="text-gray-500 mb-8">We'd love to hear from you!</p>
+        <form class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input
+            type="text"
+            placeholder="Your Name"
+            required
+            class="border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-yellow-400"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            required
+            class="border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-yellow-400"
+          />
+          <textarea
+            rows="4"
+            placeholder="Your Message"
+            class="md:col-span-2 border border-gray-300 rounded-md p-3 focus:outline-none focus:ring-2 focus:ring-yellow-400 resize-none"
+          ></textarea>
+          <button
+            type="submit"
+            class="md:col-span-2 bg-yellow-400 text-gray-900 py-3 rounded-lg font-semibold text-lg hover:bg-yellow-300 transition"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-6">
+      <p>Contact us: <a href="tel:+8801725031158" class="text-yellow-400 hover:underline">+8801725031158</a></p>
+      <p>Follow us: 
+        <a href="#" class="text-yellow-400 hover:underline">Instagram</a>, 
+        <a href="#" class="text-yellow-400 hover:underline">Facebook</a>
+      </p>
+      <p class="text-gray-400 mt-2">&copy; 2024 Burger Bachelor</p>
+    </footer>
+
+    <!-- Navbar Toggle Script -->
+    <script>
+      // Debug: confirm script loaded when served by Live Server
+      console.log("Live Server script loaded");
+
+      const toggle = document.getElementById("menu-toggle");
+      const nav = document.getElementById("navbarContent");
+
+      if (toggle && nav) {
+        toggle.addEventListener("click", () => {
+          nav.classList.toggle("hidden");
+        });
+      } else {
+        // Prevent uncaught errors that can stop scripts
+        console.warn("Navbar toggle or content not found", { toggle, nav });
+      }
+    </script>
+  </body>
+</html>
